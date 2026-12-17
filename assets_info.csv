@@ -1,0 +1,51 @@
+asset_id,asset_name,asset_type,asset_status,deployed_branch_id,asset_cost,depreciation_percent,deployment_date
+1001,Delivery Scooter,Delivery Vehicle,Inactive,15,3988.71,16.11,07/05/23
+1002,POS System,Delivery Vehicle,Under Maintenance,15,7290.5,7.37,12/10/23
+1003,POS System,Kitchen Equipment,Under Maintenance,2,18050.11,11.1,18/06/24
+1004,Dough Sheeter,IT Equipment,Under Maintenance,7,26072.58,15.14,12/03/20
+1005,Delivery Scooter,IT Equipment,Inactive,10,13212.78,17.1,29/03/20
+1006,Mixer,Delivery Vehicle,Under Maintenance,3,2624.4,9.24,03/07/24
+1007,Dough Sheeter,IT Equipment,Under Maintenance,12,24140.48,18.19,27/09/20
+1008,POS System,IT Equipment,Under Maintenance,18,34813.66,14.86,07/03/21
+1009,POS System,Kitchen Equipment,Under Maintenance,20,7793.75,14.4,19/01/23
+1010,Refrigerator,IT Equipment,Under Maintenance,4,25434.64,7.19,30/10/20
+1011,Delivery Scooter,Delivery Vehicle,Inactive,8,6077.57,19.61,14/01/24
+1012,Refrigerator,Kitchen Equipment,Under Maintenance,16,36717.48,13.55,08/09/21
+1013,Delivery Scooter,Kitchen Equipment,Under Maintenance,3,20335.22,5.5,19/03/21
+1014,POS System,Delivery Vehicle,Inactive,9,18210.05,6.68,23/02/20
+1015,Refrigerator,IT Equipment,Under Maintenance,10,26801.12,13.08,24/05/23
+1016,Delivery Scooter,Kitchen Equipment,Inactive,6,39734.29,19.15,07/03/24
+1017,Refrigerator,IT Equipment,Under Maintenance,15,28000.38,11.88,18/07/19
+1018,Mixer,Delivery Vehicle,Active,2,32045.56,18.75,17/12/19
+1019,Dough Sheeter,Delivery Vehicle,Active,5,44797.84,17.95,25/09/23
+1020,Dough Sheeter,Kitchen Equipment,Inactive,5,24685.38,8.48,13/01/23
+1021,Oven,IT Equipment,Under Maintenance,7,35581.51,16.19,25/07/20
+1022,Oven,Delivery Vehicle,Active,16,21045.94,16.51,13/06/24
+1023,POS System,Delivery Vehicle,Under Maintenance,15,16646.54,10.26,21/07/20
+1024,Delivery Scooter,Delivery Vehicle,Under Maintenance,5,45169.22,13.55,09/09/19
+1025,POS System,Kitchen Equipment,Active,8,34155.41,17.56,06/04/23
+1026,Oven,Delivery Vehicle,Active,18,20224.1,18.76,27/07/22
+1027,POS System,Kitchen Equipment,Inactive,19,43704.15,6.96,29/05/21
+1028,Dough Sheeter,Kitchen Equipment,Active,19,17794.19,6.32,12/06/23
+1029,Mixer,IT Equipment,Active,18,18120.84,18.25,16/03/22
+1030,Oven,Kitchen Equipment,Under Maintenance,15,24102.02,16.38,09/03/21
+1031,Dough Sheeter,Kitchen Equipment,Inactive,1,17785.71,18.91,11/01/24
+1032,POS System,Delivery Vehicle,Active,20,25593.22,18.88,11/08/19
+1033,Oven,IT Equipment,Inactive,2,28629.32,19.07,26/05/22
+1034,Mixer,Delivery Vehicle,Inactive,15,16920.54,11.75,27/02/24
+1035,Mixer,Delivery Vehicle,Under Maintenance,18,42781.94,6.36,17/05/22
+1036,Dough Sheeter,IT Equipment,Inactive,17,14167.8,18.05,28/06/20
+1037,Mixer,IT Equipment,Active,3,3451.06,6.67,11/09/19
+1038,Refrigerator,Delivery Vehicle,Under Maintenance,15,27426.37,15.68,29/02/20
+1039,Dough Sheeter,Delivery Vehicle,Under Maintenance,3,43171,6.42,27/11/20
+1040,POS System,IT Equipment,Inactive,13,6460.41,7,10/02/23
+1041,POS System,Kitchen Equipment,Under Maintenance,12,46681.07,8.12,20/01/20
+1042,Dough Sheeter,Kitchen Equipment,Under Maintenance,6,16130.32,8.65,28/03/22
+1043,Oven,Delivery Vehicle,Under Maintenance,6,43583.2,9.81,26/11/20
+1044,Delivery Scooter,Delivery Vehicle,Inactive,1,36849.61,18.17,06/10/23
+1045,Mixer,Delivery Vehicle,Active,1,28001.97,6.92,25/08/21
+1046,Dough Sheeter,Delivery Vehicle,Under Maintenance,11,34595.5,9.48,21/08/19
+1047,Mixer,IT Equipment,Inactive,10,5448.16,19.06,14/02/20
+1048,POS System,Delivery Vehicle,Active,14,13115.76,14.81,22/08/21
+1049,Refrigerator,Kitchen Equipment,Under Maintenance,16,29056.75,11.44,15/06/22
+1050,Mixer,Kitchen Equipment,Under Maintenance,4,27664.25,16.48,26/05/20

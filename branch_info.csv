@@ -1,0 +1,21 @@
+Branch_ID,branch_manager_id,Branch_name,Brach_city,Branch_Open_Date,Branch_status,Branch_address,Branch_Investment_cost
+1,5004,East End Pizza,Houston,2018-07-11 06:07:26,Inactive,"Unit 3441 Box 6092, DPO AA 75876",425628.38
+2,5017,Downtown Pizza,Phoenix,2019-09-16 22:58:47,Active,"7577 Wolfe Lakes Suite 631, Janicechester, DE 20075",323977.18
+3,5007,Downtown Pizza,Houston,2020-05-06 20:36:18,Active,"03793 Herrera Vista, Davidfort, FM 83213",131749.52
+4,5002,East End Pizza,New York,2020-06-04 20:07:43,Active,"31014 Moody Groves Apt. 004, Port Davidshire, IA 35877",251062.03
+5,5009,East End Pizza,Houston,2020-06-06 20:59:09,Active,"418 Patricia Neck, Jacobhaven, RI 83248",350399.63
+6,5020,Westside Pizzeria,Los Angeles,2020-06-27 21:20:50,Active,"766 Lynn Burg, Ryanshire, UT 97211",58604.16
+7,5010,East End Pizza,Los Angeles,2020-10-02 12:27:12,Active,"4445 Bennett Course Apt. 601, Port Stevenstad, SC 22875",195330.9
+8,5003,North Hills Pizza,Houston,2020-10-25 19:04:04,Active,"064 Christopher Turnpike, North Ashleyburgh, SD 59647",477668.78
+9,5013,Westside Pizzeria,Chicago,2020-10-27 08:08:37,Active,"64631 Craig Rest, Christopherberg, WY 97346",317098.23
+10,5005,Downtown Pizza,Phoenix,2021-06-28 08:23:17,Inactive,"62482 John Hills, Kimside, MA 61875",84587.34
+11,5012,Westside Pizzeria,Houston,2021-10-07 18:36:30,Active,"8581 Jay Shoals Suite 043, Stephaniefurt, WY 29477",271610.28
+12,5011,East End Pizza,Los Angeles,2021-12-11 23:24:04,Active,"8554 James Rue Suite 704, Martinezburgh, MO 69162",428139.57
+13,5001,Westside Pizzeria,Chicago,2021-12-18 14:49:55,Active,"9375 Vincent Skyway, Stevenport, ND 77273",101315.32
+14,5016,East End Pizza,Houston,2021-12-22 00:39:12,Active,"69894 Cole Mount, North Christine, FM 26919",316434.38
+15,5018,Westside Pizzeria,Chicago,2022-02-06 12:04:43,Active,"7553 Stephanie Road, Thompsonborough, ME 63583",287671.67
+16,5008,Southside Pizza,New York,2023-03-21 05:06:38,Inactive,"USS Garcia, FPO AP 84737",296649.25
+17,5014,Southside Pizza,New York,2023-12-04 16:22:23,Active,"021 Barron Throughway Suite 076, Stephenville, PR 82640",386731.27
+18,5006,Southside Pizza,Chicago,2024-01-29 05:39:27,Active,"1475 Steven Lodge, South Taylorport, WY 86893",455487.03
+19,5019,Southside Pizza,Houston,2024-03-01 15:11:57,Active,"USNS Hooper, FPO AE 31878",405881.37
+20,5015,Westside Pizzeria,Chicago,2024-03-18 06:41:58,Active,"9189 Michael Forest, Jessicafort, NE 95295",189812.4
